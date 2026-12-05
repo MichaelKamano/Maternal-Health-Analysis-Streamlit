@@ -1,0 +1,131 @@
+factor,factor_label,group,level,n,sample_pct,weighted_pct,ci_low,ci_high,unweighted_pct,low_n
+mother_education,Mother's education,Maternal,no education,2563,21.9,53.0,49.1,56.9,49.1,False
+mother_education,Mother's education,Maternal,primary,3941,33.6,87.5,86.1,88.9,85.2,False
+mother_education,Mother's education,Maternal,secondary,3583,30.6,95.0,94.1,96.0,94.6,False
+mother_education,Mother's education,Maternal,higher,1641,14.0,99.2,98.6,99.7,99.3,False
+partner_education,Partner's education,Maternal,no education,2085,17.8,50.7,46.3,55.0,46.4,False
+partner_education,Partner's education,Maternal,primary,3104,26.5,86.8,85.3,88.3,84.1,False
+partner_education,Partner's education,Maternal,secondary,2574,21.9,95.2,94.3,96.2,93.2,False
+partner_education,Partner's education,Maternal,higher,1781,15.2,98.7,98.2,99.2,97.4,False
+partner_education,Partner's education,Maternal,not recorded,2184,18.6,90.1,88.6,91.6,88.0,False
+mother_age_at_birth,Mother's age at birth,Maternal,<20,1030,8.8,86.0,83.4,88.5,81.5,False
+mother_age_at_birth,Mother's age at birth,Maternal,20-24,3289,28.0,91.2,90.0,92.4,86.4,False
+mother_age_at_birth,Mother's age at birth,Maternal,25-29,3172,27.0,90.9,89.7,92.1,83.7,False
+mother_age_at_birth,Mother's age at birth,Maternal,30-34,2293,19.6,88.0,86.3,89.6,79.5,False
+mother_age_at_birth,Mother's age at birth,Maternal,35-39,1405,12.0,85.8,83.5,88.0,76.8,False
+mother_age_at_birth,Mother's age at birth,Maternal,40+,539,4.6,81.2,77.1,85.4,73.7,False
+birth_order,Birth order,Maternal,1st,3157,26.9,94.0,93.0,94.9,91.1,False
+birth_order,Birth order,Maternal,2nd,2593,22.1,93.1,92.0,94.2,88.5,False
+birth_order,Birth order,Maternal,3rd,1978,16.9,91.8,90.5,93.1,86.1,False
+birth_order,Birth order,Maternal,4th,1302,11.1,87.9,85.9,89.9,81.3,False
+birth_order,Birth order,Maternal,5th+,2698,23.0,72.6,70.1,75.2,63.2,False
+birth_interval,Preceding birth interval,Maternal,first birth,3157,26.9,94.0,93.0,94.9,91.1,False
+birth_interval,Preceding birth interval,Maternal,under 24 months,1665,14.2,80.5,77.7,83.2,69.7,False
+birth_interval,Preceding birth interval,Maternal,24-35 months,2230,19.0,78.4,75.9,80.8,68.9,False
+birth_interval,Preceding birth interval,Maternal,36+ months,4635,39.5,91.5,90.5,92.5,86.8,False
+birth_interval,Preceding birth interval,Maternal,not recorded,41,0.3,100.0,100.0,100.0,100.0,False
+marital_status,Marital status,Maternal,never in union,1139,9.7,91.7,89.8,93.6,90.9,False
+marital_status,Marital status,Maternal,no longer living together/separated,649,5.5,90.5,87.8,93.2,88.8,False
+marital_status,Marital status,Maternal,divorced,135,1.2,90.4,83.9,96.9,83.0,False
+marital_status,Marital status,Maternal,living with partner,891,7.6,89.9,87.7,92.2,86.3,False
+marital_status,Marital status,Maternal,married,8737,74.5,88.5,87.5,89.6,80.3,False
+marital_status,Marital status,Maternal,widowed,177,1.5,76.6,69.0,84.1,72.3,False
+health_decision_maker,Who decides on mother's health care,Maternal,someone else,16,0.1,93.0,84.2,100.0,81.2,True
+health_decision_maker,Who decides on mother's health care,Maternal,respondent alone,3193,27.2,91.1,89.9,92.3,85.4,False
+health_decision_maker,Who decides on mother's health care,Maternal,not recorded,2100,17.9,90.2,88.7,91.7,88.1,False
+health_decision_maker,Who decides on mother's health care,Maternal,respondent and husband/partner,4507,38.4,89.6,88.4,90.8,81.9,False
+health_decision_maker,Who decides on mother's health care,Maternal,husband/partner alone,1904,16.2,81.1,78.4,83.7,70.7,False
+health_decision_maker,Who decides on mother's health care,Maternal,other,8,0.1,69.3,30.2,100.0,62.5,True
+multiple_birth,Multiple birth,Maternal,No,11362,96.9,89.0,88.1,89.9,82.0,False
+multiple_birth,Multiple birth,Maternal,Yes,366,3.1,90.6,86.4,94.8,87.2,False
+child_sex,Child sex,Maternal,female,5694,48.6,89.1,88.0,90.2,81.6,False
+child_sex,Child sex,Maternal,male,6034,51.4,89.0,87.9,90.1,82.7,False
+out_anc_visits,Antenatal visits,Antenatal/postnatal,"(-0.001, 3.0]",3913,33.4,81.3,79.7,83.0,72.4,False
+out_anc_visits,Antenatal visits,Antenatal/postnatal,"(3.0, 4.0]",2573,21.9,91.7,90.4,93.0,87.6,False
+out_anc_visits,Antenatal visits,Antenatal/postnatal,"(4.0, 5.0]",1984,16.9,93.5,92.3,94.7,88.7,False
+out_anc_visits,Antenatal visits,Antenatal/postnatal,"(5.0, 20.0]",1931,16.5,95.7,94.6,96.7,93.0,False
+out_anc_visits,Antenatal visits,Antenatal/postnatal,Missing,1327,11.3,83.7,81.3,86.2,74.8,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,1,428,3.6,96.0,94.1,97.9,93.0,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,2,777,6.6,94.5,92.7,96.2,89.8,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,3,1577,13.4,94.2,93.0,95.5,90.6,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,4,2354,20.1,92.0,90.7,93.3,86.7,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,5,2233,19.0,88.8,87.2,90.4,83.4,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,6,1684,14.4,87.2,85.3,89.1,81.3,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,7,729,6.2,83.8,80.5,87.0,78.5,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,8,181,1.5,80.0,73.6,86.5,74.6,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,9,63,0.5,89.3,81.6,96.9,76.2,False
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,10,1,0.0,100.0,100.0,100.0,100.0,True
+out_anc_first_month,Month of first antenatal visit,Antenatal/postnatal,Missing,1701,14.5,76.3,73.4,79.1,63.7,False
+out_iron_in_pregnancy,Iron in pregnancy,Antenatal/postnatal,No,1075,9.2,72.6,68.8,76.4,58.3,False
+out_iron_in_pregnancy,Iron in pregnancy,Antenatal/postnatal,Yes,9332,79.6,91.0,90.2,91.8,86.0,False
+out_iron_in_pregnancy,Iron in pregnancy,Antenatal/postnatal,Missing,1321,11.3,83.5,81.0,86.0,74.6,False
+out_pnc_mother_checked,Postnatal check (mother),Antenatal/postnatal,No,2421,20.6,67.9,65.2,70.7,53.9,False
+out_pnc_mother_checked,Postnatal check (mother),Antenatal/postnatal,Yes,7988,68.1,94.5,93.9,95.1,92.0,False
+out_pnc_mother_checked,Postnatal check (mother),Antenatal/postnatal,Missing,1319,11.2,83.6,81.1,86.0,74.5,False
+out_pnc_child_checked,Postnatal check (child),Antenatal/postnatal,No,1940,16.5,59.5,56.3,62.8,47.3,False
+out_pnc_child_checked,Postnatal check (child),Antenatal/postnatal,Yes,8466,72.2,93.8,93.2,94.5,91.3,False
+out_pnc_child_checked,Postnatal check (child),Antenatal/postnatal,Missing,1322,11.3,83.5,81.0,86.0,74.4,False
+wealth_group,Household wealth group,Household,poorest,3844,32.8,68.6,66.1,71.2,58.3,False
+wealth_group,Household wealth group,Household,poorer,1984,16.9,88.5,86.7,90.2,87.9,False
+wealth_group,Household wealth group,Household,middle,2034,17.3,94.0,92.6,95.5,93.7,False
+wealth_group,Household wealth group,Household,richer,2219,18.9,97.3,96.6,98.1,95.8,False
+wealth_group,Household wealth group,Household,richest,1647,14.0,98.7,97.9,99.4,98.3,False
+residence,Place of residence,Household,urban,4003,34.1,97.1,96.4,97.8,93.8,False
+residence,Place of residence,Household,rural,7725,65.9,84.3,83.0,85.6,76.1,False
+household_size,Household size,Household,1-3,1912,16.3,95.4,94.4,96.4,92.1,False
+household_size,Household size,Household,4-5,4267,36.4,91.6,90.5,92.8,86.2,False
+household_size,Household size,Household,6-7,2895,24.7,86.5,84.8,88.1,79.7,False
+household_size,Household size,Household,8+,2654,22.6,80.1,77.9,82.4,71.3,False
+water_source,Main water source,Household,bottled water,372,3.2,99.2,98.3,100.0,98.7,False
+water_source,Main water source,Household,piped into dwelling,574,4.9,98.4,97.2,99.7,97.6,False
+water_source,Main water source,Household,piped to yard/plot,1613,13.8,96.0,94.7,97.4,92.7,False
+water_source,Main water source,Household,other,125,1.1,91.9,85.3,98.4,92.8,False
+water_source,Main water source,Household,rainwater,725,6.2,91.4,88.3,94.5,90.8,False
+water_source,Main water source,Household,cart with small tank,145,1.2,91.2,85.0,97.4,84.8,False
+water_source,Main water source,Household,tanker truck,327,2.8,91.1,86.5,95.7,85.3,False
+water_source,Main water source,Household,protected spring,734,6.3,91.0,88.7,93.2,91.3,False
+water_source,Main water source,Household,piped to neighbor,527,4.5,89.7,86.1,93.3,87.7,False
+water_source,Main water source,Household,public tap/standpipe,1219,10.4,89.1,86.6,91.7,79.5,False
+water_source,Main water source,Household,protected well,918,7.8,89.1,86.4,91.8,81.9,False
+water_source,Main water source,Household,tube well or borehole,1087,9.3,85.1,81.7,88.6,75.0,False
+water_source,Main water source,Household,unprotected spring,352,3.0,84.2,79.8,88.6,81.5,False
+water_source,Main water source,Household,river/dam/lake/ponds/stream/canal/irrigation ch...,2225,19.0,75.8,72.8,78.9,68.3,False
+water_source,Main water source,Household,unprotected well,424,3.6,73.6,66.6,80.6,57.8,False
+water_source,Main water source,Household,Missing,361,3.1,91.8,88.8,94.9,87.8,False
+toilet_type,Toilet type,Household,composting toilet,4,0.0,100.0,100.0,100.0,100.0,True
+toilet_type,Toilet type,Household,flush to septic tank,738,6.3,98.3,97.5,99.2,96.1,False
+toilet_type,Toilet type,Household,flush to piped sewer system,547,4.7,98.1,96.8,99.3,96.2,False
+toilet_type,Toilet type,Household,flush to pit latrine,389,3.3,96.9,94.7,99.0,94.6,False
+toilet_type,Toilet type,Household,hanging toilet/latrine,10,0.1,96.7,90.1,100.0,90.0,True
+toilet_type,Toilet type,Household,ventilated improved pit latrine (vip),1167,10.0,95.8,94.5,97.2,94.4,False
+toilet_type,Toilet type,Household,flush to somewhere else,35,0.3,95.5,88.9,100.0,94.3,False
+toilet_type,Toilet type,Household,"flush, don't know where",41,0.3,95.3,87.2,100.0,95.1,False
+toilet_type,Toilet type,Household,other,19,0.2,91.6,82.0,100.0,84.2,True
+toilet_type,Toilet type,Household,pit latrine with slab,3944,33.6,91.1,90.0,92.3,87.4,False
+toilet_type,Toilet type,Household,bucket toilet,52,0.4,89.0,84.4,93.6,86.5,False
+toilet_type,Toilet type,Household,pit latrine without slab/open pit,2380,20.3,87.1,85.3,89.0,85.8,False
+toilet_type,Toilet type,Household,no facility/bush/field,2041,17.4,55.9,51.5,60.4,47.8,False
+toilet_type,Toilet type,Household,Missing,361,3.1,91.8,88.8,94.9,87.8,False
+cooking_fuel,Cooking fuel,Household,electricity,8,0.1,100.0,100.0,100.0,100.0,True
+cooking_fuel,Cooking fuel,Household,alcohol/ethanol,7,0.1,100.0,100.0,100.0,100.0,True
+cooking_fuel,Cooking fuel,Household,agricultural crop,5,0.0,100.0,100.0,100.0,100.0,True
+cooking_fuel,Cooking fuel,Household,biogas,12,0.1,100.0,100.0,100.0,100.0,True
+cooking_fuel,Cooking fuel,Household,natural gas,81,0.7,99.3,98.1,100.0,98.8,False
+cooking_fuel,Cooking fuel,Household,lpg,1731,14.8,98.8,98.1,99.4,98.7,False
+cooking_fuel,Cooking fuel,Household,kerosene,138,1.2,97.1,94.6,99.5,94.9,False
+cooking_fuel,Cooking fuel,Household,no food cooked in house,12,0.1,96.7,90.0,100.0,91.7,True
+cooking_fuel,Cooking fuel,Household,charcoal,1934,16.5,93.8,92.4,95.2,92.4,False
+cooking_fuel,Cooking fuel,Household,wood,7407,63.2,82.8,81.4,84.2,74.8,False
+cooking_fuel,Cooking fuel,Household,straw/shrubs/grass,20,0.2,63.6,38.1,89.1,65.0,True
+cooking_fuel,Cooking fuel,Household,Missing,373,3.2,92.0,89.0,95.0,88.2,False
+has_electricity,Household has electricity,Household,No,6281,53.6,80.3,78.7,81.9,71.4,False
+has_electricity,Household has electricity,Household,Yes,5086,43.4,96.7,96.1,97.3,95.0,False
+has_electricity,Household has electricity,Household,Missing,361,3.1,91.8,88.8,94.9,87.8,False
+has_mobile_phone,Household has a mobile phone,Household,No,2652,22.6,78.1,75.9,80.3,69.8,False
+has_mobile_phone,Household has a mobile phone,Household,Yes,9076,77.4,91.7,90.9,92.6,85.8,False
+distance_problem_big,Distance to facility is a big problem,Household,No,4206,35.9,91.7,90.7,92.7,86.0,False
+distance_problem_big,Distance to facility is a big problem,Household,Yes,1942,16.6,81.0,78.6,83.4,72.0,False
+distance_problem_big,Distance to facility is a big problem,Household,Missing,5580,47.6,89.2,88.0,90.3,82.8,False
+money_problem_big,Money is a big problem for care,Household,No,5714,48.7,89.4,88.3,90.5,82.6,False
+money_problem_big,Money is a big problem for care,Household,Yes,434,3.7,80.4,75.3,85.4,68.2,False
+money_problem_big,Money is a big problem for care,Household,Missing,5580,47.6,89.2,88.0,90.3,82.8,False

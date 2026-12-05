@@ -1,0 +1,9 @@
+model,feature_set,n_features,cv_roc_auc,cv_accuracy,cv_precision,cv_recall,cv_f1,cv_pr_auc,evaluation
+Logistic Regression,A,22,0.8509,0.8508,0.8802,0.949,0.9132,0.9616,5-fold group CV on training split (unweighted)
+Logistic Regression,B,33,0.8556,0.8517,0.8861,0.9419,0.913,0.9629,5-fold group CV on training split (unweighted)
+Decision Tree,A,22,0.8308,,,,,,5-fold group CV on training split (unweighted)
+Decision Tree,B,33,0.8345,,,,,,5-fold group CV on training split (unweighted)
+Random Forest,A,22,0.8557,,,,,,5-fold group CV on training split (unweighted)
+Random Forest,B,33,0.8619,,,,,,5-fold group CV on training split (unweighted)
+XGBoost,A,22,0.8522,,,,,,5-fold group CV on training split (unweighted)
+XGBoost,B,33,0.8598,,,,,,5-fold group CV on training split (unweighted)

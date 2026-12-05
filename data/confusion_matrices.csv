@@ -1,0 +1,5 @@
+model,feature_set,tn,fp,fn,tp
+MLP,A,428,68,545,1350
+MLP,B,441,55,543,1352
+Embedding MLP,A,436,60,523,1372
+Embedding MLP,B,444,52,533,1362

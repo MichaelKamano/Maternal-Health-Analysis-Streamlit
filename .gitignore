@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# NEVER commit individual-level survey data
+*.dta
+*.DTA
+*.sav
+*.parquet
+dhs_clean*
+**/raw/
+Master_Final_Notebook.ipynb
+dashboard_data/
+.streamlit/secrets.toml

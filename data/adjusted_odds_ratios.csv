@@ -1,0 +1,30 @@
+factor,level,odds_ratio,or_low,or_high,z,significant_5pct
+partner_education,primary,1.38,1.06,1.79,2.4,True
+partner_education,secondary,2.03,1.46,2.82,4.25,True
+partner_education,higher,2.83,1.63,4.93,3.68,True
+partner_education,not recorded,1.15,0.86,1.54,0.94,False
+mother_education,primary,1.98,1.55,2.53,5.48,True
+mother_education,secondary,2.46,1.8,3.38,5.62,True
+mother_education,higher,6.33,2.83,14.17,4.49,True
+toilet_type,no facility/bush/field,0.56,0.43,0.74,-4.04,True
+toilet_type,flush to septic tank,1.93,0.93,4.0,1.76,False
+toilet_type,flush to piped sewer system,1.6,0.72,3.54,1.16,False
+toilet_type,flush to pit latrine,1.44,0.62,3.31,0.85,False
+toilet_type,bucket toilet,4.03,1.79,9.09,3.36,True
+toilet_type,"flush, don't know where",0.35,0.06,2.25,-1.1,False
+toilet_type,flush to somewhere else,0.51,0.1,2.6,-0.82,False
+toilet_type,Missing,1.09,0.68,1.76,0.36,False
+out_pnc_child_checked,Yes,2.52,1.95,3.25,7.11,True
+out_pnc_child_checked,Missing,0.14,0.01,1.28,-1.74,False
+wealth_group,poorer,1.4,1.11,1.77,2.82,True
+wealth_group,middle,2.43,1.77,3.33,5.47,True
+wealth_group,richer,4.22,2.82,6.32,6.98,True
+wealth_group,richest,3.87,1.78,8.39,3.42,True
+out_pnc_mother_checked,Yes,3.07,2.43,3.89,9.31,True
+out_pnc_mother_checked,Missing,5.23,0.37,74.81,1.22,False
+birth_order,2nd,0.88,0.69,1.12,-1.01,False
+birth_order,3rd,0.92,0.71,1.21,-0.57,False
+birth_order,4th,0.86,0.66,1.14,-1.04,False
+birth_order,5th+,0.53,0.4,0.68,-4.78,True
+out_iron_in_pregnancy,Yes,1.92,1.46,2.53,4.68,True
+out_iron_in_pregnancy,Missing,7.72,1.83,32.54,2.78,True

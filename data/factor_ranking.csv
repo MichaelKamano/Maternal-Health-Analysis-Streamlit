@@ -1,0 +1,25 @@
+factor,group,spread_pp,highest_level,highest_pct,lowest_level,lowest_pct,cramers_v,chi2_p,missing_pct
+partner_education,Maternal,48.1,higher,98.703,no education,50.651,0.45,0.0,0.0
+mother_education,Maternal,46.2,higher,99.194,no education,53.003,0.474,0.0,0.0
+toilet_type,Household,42.4,flush to septic tank,98.341,no facility/bush/field,55.934,0.425,0.0,3.078
+out_pnc_child_checked,Antenatal,34.3,Yes,93.829,No,59.547,0.458,0.0,11.272
+wealth_group,Household,30.0,richest,98.666,poorest,68.625,0.442,0.0,0.0
+out_pnc_mother_checked,Antenatal,26.5,Yes,94.488,No,67.947,0.429,0.0,11.247
+water_source,Household,25.6,bottled water,99.199,unprotected well,73.596,0.277,0.0,3.078
+birth_order,Maternal,21.3,1st,93.977,5th+,72.632,0.28,0.0,0.0
+out_iron_in_pregnancy,Antenatal,18.4,Yes,91.005,No,72.597,0.224,0.0,11.264
+has_electricity,Household,16.4,Yes,96.69,No,80.288,0.305,0.0,3.078
+cooking_fuel,Household,16.0,lpg,98.762,wood,82.766,0.258,0.0,3.18
+out_anc_first_month,Antenatal,16.0,1,96.01,8,80.045,0.117,0.0,14.504
+birth_interval,Maternal,15.6,first birth,93.977,24-35 months,78.357,0.242,0.0,0.0
+household_size,Household,15.3,1-3,95.404,8+,80.129,0.184,0.0,0.0
+marital_status,Maternal,15.1,never in union,91.688,widowed,76.571,0.1,0.0,0.0
+out_anc_visits,Antenatal,14.3,"(5.0, 20.0]",95.674,"(-0.001, 3.0]",81.347,0.227,0.0,11.315
+has_mobile_phone,Household,13.7,Yes,91.75,No,78.075,0.175,0.0,0.0
+residence,Household,12.8,urban,97.103,rural,84.291,0.218,0.0,0.0
+distance_problem_big,Household,10.7,No,91.694,Yes,80.992,0.167,0.0,47.578
+health_decision_maker,Maternal,10.1,respondent alone,91.114,husband/partner alone,81.059,0.143,0.0,0.0
+mother_age_at_birth,Maternal,10.0,20-24,91.204,40+,81.225,0.095,0.0,0.0
+money_problem_big,Household,9.0,No,89.401,Yes,80.392,0.094,0.0,47.578
+multiple_birth,Maternal,1.6,Yes,90.613,No,88.966,0.022,0.011,0.0
+child_sex,Maternal,0.1,female,89.067,male,88.974,0.011,0.113,0.0
